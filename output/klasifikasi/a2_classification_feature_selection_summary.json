@@ -1,0 +1,454 @@
+{
+  "n_features_initial": 81,
+  "n_features_after_collinear_drop": 78,
+  "collinear_dropped": [
+    "kata_terpanjang_mentah",
+    "jumlah_dan",
+    "kata_terpanjang_host"
+  ],
+  "low_corr_candidates_lt_0_02": [
+    "pengulangan_karakter",
+    "jumlah_redirect",
+    "jumlah_koma",
+    "ekstensi_path",
+    "klik_kanan",
+    "formulir_login",
+    "domain_punycode",
+    "event_onmouseover",
+    "jumlah_dolar",
+    "jumlah_spasi",
+    "jumlah_bintang"
+  ],
+  "zero_mi_nonsig_features": [
+    "jumlah_dolar",
+    "jumlah_spasi",
+    "jumlah_bintang"
+  ],
+  "top_10_by_mi": [
+    "indeks_google",
+    "lalu_lintas_web",
+    "jumlah_hyperlink",
+    "peringkat_halaman",
+    "rasio_hyperlink_eksternal",
+    "anchor_aman",
+    "usia_domain",
+    "rasio_hyperlink_internal",
+    "kata_terpanjang_path",
+    "tautan_dalam_tag"
+  ],
+  "validation_comparison": [
+    {
+      "variant": "all_81",
+      "model": "LogisticRegression_L1",
+      "n_features": 81,
+      "fit_seconds": 0.232,
+      "AUC": 0.9786,
+      "F1": 0.9348,
+      "precision": 0.9354,
+      "recall": 0.9342,
+      "expected_cost": 158.0
+    },
+    {
+      "variant": "all_81",
+      "model": "DecisionTree_entropy",
+      "n_features": 81,
+      "fit_seconds": 0.1891,
+      "AUC": 0.939,
+      "F1": 0.9095,
+      "precision": 0.9084,
+      "recall": 0.9107,
+      "expected_cost": 218.0
+    },
+    {
+      "variant": "all_81",
+      "model": "NaiveBayes_discretized",
+      "n_features": 81,
+      "fit_seconds": 0.0184,
+      "AUC": 0.9563,
+      "F1": 0.89,
+      "precision": 0.8967,
+      "recall": 0.8834,
+      "expected_cost": 270.0
+    },
+    {
+      "variant": "collinear_removed_78",
+      "model": "LogisticRegression_L1",
+      "n_features": 78,
+      "fit_seconds": 0.1191,
+      "AUC": 0.9778,
+      "F1": 0.936,
+      "precision": 0.9377,
+      "recall": 0.9342,
+      "expected_cost": 156.0
+    },
+    {
+      "variant": "collinear_removed_78",
+      "model": "DecisionTree_entropy",
+      "n_features": 78,
+      "fit_seconds": 0.1764,
+      "AUC": 0.9438,
+      "F1": 0.905,
+      "precision": 0.9118,
+      "recall": 0.8983,
+      "expected_cost": 234.0
+    },
+    {
+      "variant": "collinear_removed_78",
+      "model": "NaiveBayes_discretized",
+      "n_features": 78,
+      "fit_seconds": 0.0258,
+      "AUC": 0.9569,
+      "F1": 0.8972,
+      "precision": 0.9011,
+      "recall": 0.8933,
+      "expected_cost": 251.0
+    },
+    {
+      "variant": "drop_zero_mi_nonsig_75",
+      "model": "LogisticRegression_L1",
+      "n_features": 75,
+      "fit_seconds": 0.1425,
+      "AUC": 0.9775,
+      "F1": 0.9342,
+      "precision": 0.9342,
+      "recall": 0.9342,
+      "expected_cost": 159.0
+    },
+    {
+      "variant": "drop_zero_mi_nonsig_75",
+      "model": "DecisionTree_entropy",
+      "n_features": 75,
+      "fit_seconds": 0.1692,
+      "AUC": 0.9452,
+      "F1": 0.904,
+      "precision": 0.9085,
+      "recall": 0.8995,
+      "expected_cost": 235.0
+    },
+    {
+      "variant": "drop_zero_mi_nonsig_75",
+      "model": "NaiveBayes_discretized",
+      "n_features": 75,
+      "fit_seconds": 0.0188,
+      "AUC": 0.9569,
+      "F1": 0.8972,
+      "precision": 0.9011,
+      "recall": 0.8933,
+      "expected_cost": 251.0
+    },
+    {
+      "variant": "drop_11_low_corr_67",
+      "model": "LogisticRegression_L1",
+      "n_features": 67,
+      "fit_seconds": 0.1085,
+      "AUC": 0.9772,
+      "F1": 0.9361,
+      "precision": 0.9366,
+      "recall": 0.9355,
+      "expected_cost": 155.0
+    },
+    {
+      "variant": "drop_11_low_corr_67",
+      "model": "DecisionTree_entropy",
+      "n_features": 67,
+      "fit_seconds": 0.1814,
+      "AUC": 0.9413,
+      "F1": 0.9053,
+      "precision": 0.9036,
+      "recall": 0.9069,
+      "expected_cost": 228.0
+    },
+    {
+      "variant": "drop_11_low_corr_67",
+      "model": "NaiveBayes_discretized",
+      "n_features": 67,
+      "fit_seconds": 0.0163,
+      "AUC": 0.956,
+      "F1": 0.896,
+      "precision": 0.8999,
+      "recall": 0.8921,
+      "expected_cost": 254.0
+    },
+    {
+      "variant": "mi_top_50",
+      "model": "LogisticRegression_L1",
+      "n_features": 50,
+      "fit_seconds": 0.1064,
+      "AUC": 0.9766,
+      "F1": 0.9292,
+      "precision": 0.9303,
+      "recall": 0.928,
+      "expected_cost": 172.0
+    },
+    {
+      "variant": "mi_top_50",
+      "model": "DecisionTree_entropy",
+      "n_features": 50,
+      "fit_seconds": 0.1571,
+      "AUC": 0.9499,
+      "F1": 0.9092,
+      "precision": 0.9115,
+      "recall": 0.9069,
+      "expected_cost": 221.0
+    },
+    {
+      "variant": "mi_top_50",
+      "model": "NaiveBayes_discretized",
+      "n_features": 50,
+      "fit_seconds": 0.0128,
+      "AUC": 0.9568,
+      "F1": 0.8987,
+      "precision": 0.9004,
+      "recall": 0.897,
+      "expected_cost": 246.0
+    },
+    {
+      "variant": "mi_top_40",
+      "model": "LogisticRegression_L1",
+      "n_features": 40,
+      "fit_seconds": 0.0623,
+      "AUC": 0.9748,
+      "F1": 0.9222,
+      "precision": 0.9251,
+      "recall": 0.9194,
+      "expected_cost": 190.0
+    },
+    {
+      "variant": "mi_top_40",
+      "model": "DecisionTree_entropy",
+      "n_features": 40,
+      "fit_seconds": 0.1596,
+      "AUC": 0.9529,
+      "F1": 0.909,
+      "precision": 0.9199,
+      "recall": 0.8983,
+      "expected_cost": 227.0
+    },
+    {
+      "variant": "mi_top_40",
+      "model": "NaiveBayes_discretized",
+      "n_features": 40,
+      "fit_seconds": 0.0117,
+      "AUC": 0.9583,
+      "F1": 0.9031,
+      "precision": 0.9042,
+      "recall": 0.902,
+      "expected_cost": 235.0
+    },
+    {
+      "variant": "mi_top_30",
+      "model": "LogisticRegression_L1",
+      "n_features": 30,
+      "fit_seconds": 0.0564,
+      "AUC": 0.9713,
+      "F1": 0.9154,
+      "precision": 0.9177,
+      "recall": 0.9132,
+      "expected_cost": 206.0
+    },
+    {
+      "variant": "mi_top_30",
+      "model": "DecisionTree_entropy",
+      "n_features": 30,
+      "fit_seconds": 0.1506,
+      "AUC": 0.9418,
+      "F1": 0.9126,
+      "precision": 0.912,
+      "recall": 0.9132,
+      "expected_cost": 211.0
+    },
+    {
+      "variant": "mi_top_30",
+      "model": "NaiveBayes_discretized",
+      "n_features": 30,
+      "fit_seconds": 0.0082,
+      "AUC": 0.9639,
+      "F1": 0.904,
+      "precision": 0.9023,
+      "recall": 0.9057,
+      "expected_cost": 231.0
+    }
+  ],
+  "cv_5fold_summary": [
+    {
+      "variant": "all_81",
+      "model": "LogisticRegression_L1",
+      "n_features_mean": 81.0,
+      "auc_mean": 0.9791,
+      "auc_std": 0.0024,
+      "f1_mean": 0.9328,
+      "f1_std": 0.0058,
+      "cost_mean": 129.8
+    },
+    {
+      "variant": "all_81",
+      "model": "DecisionTree_entropy",
+      "n_features_mean": 81.0,
+      "auc_mean": 0.92,
+      "auc_std": 0.0068,
+      "f1_mean": 0.9123,
+      "f1_std": 0.0037,
+      "cost_mean": 167.6
+    },
+    {
+      "variant": "all_81",
+      "model": "NaiveBayes_discretized",
+      "n_features_mean": 81.0,
+      "auc_mean": 0.9644,
+      "auc_std": 0.0071,
+      "f1_mean": 0.897,
+      "f1_std": 0.0139,
+      "cost_mean": 200.0
+    },
+    {
+      "variant": "collinear_removed_78",
+      "model": "LogisticRegression_L1",
+      "n_features_mean": 78.0,
+      "auc_mean": 0.9789,
+      "auc_std": 0.0019,
+      "f1_mean": 0.9314,
+      "f1_std": 0.0064,
+      "cost_mean": 133.2
+    },
+    {
+      "variant": "collinear_removed_78",
+      "model": "DecisionTree_entropy",
+      "n_features_mean": 78.0,
+      "auc_mean": 0.9234,
+      "auc_std": 0.0114,
+      "f1_mean": 0.9136,
+      "f1_std": 0.007,
+      "cost_mean": 166.4
+    },
+    {
+      "variant": "collinear_removed_78",
+      "model": "NaiveBayes_discretized",
+      "n_features_mean": 78.0,
+      "auc_mean": 0.9654,
+      "auc_std": 0.0069,
+      "f1_mean": 0.9002,
+      "f1_std": 0.0137,
+      "cost_mean": 193.6
+    },
+    {
+      "variant": "drop_zero_mi_nonsig_75",
+      "model": "LogisticRegression_L1",
+      "n_features_mean": 75.4,
+      "auc_mean": 0.979,
+      "auc_std": 0.0019,
+      "f1_mean": 0.9315,
+      "f1_std": 0.0065,
+      "cost_mean": 132.6
+    },
+    {
+      "variant": "drop_zero_mi_nonsig_75",
+      "model": "DecisionTree_entropy",
+      "n_features_mean": 75.4,
+      "auc_mean": 0.9233,
+      "auc_std": 0.011,
+      "f1_mean": 0.9114,
+      "f1_std": 0.0037,
+      "cost_mean": 170.4
+    },
+    {
+      "variant": "drop_zero_mi_nonsig_75",
+      "model": "NaiveBayes_discretized",
+      "n_features_mean": 75.4,
+      "auc_mean": 0.9654,
+      "auc_std": 0.007,
+      "f1_mean": 0.9002,
+      "f1_std": 0.0139,
+      "cost_mean": 193.4
+    },
+    {
+      "variant": "drop_11_low_corr_67",
+      "model": "LogisticRegression_L1",
+      "n_features_mean": 67.2,
+      "auc_mean": 0.9789,
+      "auc_std": 0.0019,
+      "f1_mean": 0.9319,
+      "f1_std": 0.0073,
+      "cost_mean": 131.6
+    },
+    {
+      "variant": "drop_11_low_corr_67",
+      "model": "DecisionTree_entropy",
+      "n_features_mean": 67.2,
+      "auc_mean": 0.9238,
+      "auc_std": 0.0105,
+      "f1_mean": 0.9142,
+      "f1_std": 0.0093,
+      "cost_mean": 165.8
+    },
+    {
+      "variant": "drop_11_low_corr_67",
+      "model": "NaiveBayes_discretized",
+      "n_features_mean": 67.2,
+      "auc_mean": 0.9647,
+      "auc_std": 0.007,
+      "f1_mean": 0.899,
+      "f1_std": 0.0122,
+      "cost_mean": 195.4
+    },
+    {
+      "variant": "mi_top_50",
+      "model": "LogisticRegression_L1",
+      "n_features_mean": 50.0,
+      "auc_mean": 0.9786,
+      "auc_std": 0.0017,
+      "f1_mean": 0.9304,
+      "f1_std": 0.0056,
+      "cost_mean": 135.2
+    },
+    {
+      "variant": "mi_top_50",
+      "model": "DecisionTree_entropy",
+      "n_features_mean": 50.0,
+      "auc_mean": 0.9235,
+      "auc_std": 0.0132,
+      "f1_mean": 0.9141,
+      "f1_std": 0.009,
+      "cost_mean": 163.2
+    },
+    {
+      "variant": "mi_top_50",
+      "model": "NaiveBayes_discretized",
+      "n_features_mean": 50.0,
+      "auc_mean": 0.9651,
+      "auc_std": 0.0074,
+      "f1_mean": 0.8992,
+      "f1_std": 0.0124,
+      "cost_mean": 194.6
+    },
+    {
+      "variant": "mi_top_30",
+      "model": "LogisticRegression_L1",
+      "n_features_mean": 30.0,
+      "auc_mean": 0.975,
+      "auc_std": 0.0025,
+      "f1_mean": 0.9246,
+      "f1_std": 0.0047,
+      "cost_mean": 145.6
+    },
+    {
+      "variant": "mi_top_30",
+      "model": "DecisionTree_entropy",
+      "n_features_mean": 30.0,
+      "auc_mean": 0.9329,
+      "auc_std": 0.0063,
+      "f1_mean": 0.9175,
+      "f1_std": 0.0051,
+      "cost_mean": 157.4
+    },
+    {
+      "variant": "mi_top_30",
+      "model": "NaiveBayes_discretized",
+      "n_features_mean": 30.0,
+      "auc_mean": 0.9688,
+      "auc_std": 0.0075,
+      "f1_mean": 0.9066,
+      "f1_std": 0.0115,
+      "cost_mean": 177.0
+    }
+  ]
+}

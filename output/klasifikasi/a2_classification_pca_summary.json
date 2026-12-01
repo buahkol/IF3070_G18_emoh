@@ -1,0 +1,130 @@
+{
+  "pca95_all78_components": 63,
+  "pca95_all78_explained_variance": 0.954458,
+  "pca90_all78_components": 55,
+  "pca90_all78_explained_variance": 0.901601,
+  "pca95_mi30_components": 23,
+  "pca95_mi30_explained_variance": 0.954575,
+  "diagnostics": [
+    {
+      "variant": "no_pca_all78",
+      "model": "LogisticRegression_L1",
+      "n_components": 78,
+      "AUC": 0.9777,
+      "F1": 0.9354,
+      "precision": 0.9366,
+      "recall": 0.9342,
+      "expected_cost": 157.0
+    },
+    {
+      "variant": "no_pca_all78",
+      "model": "DecisionTree_entropy",
+      "n_components": 78,
+      "AUC": 0.9494,
+      "F1": 0.9108,
+      "precision": 0.9097,
+      "recall": 0.9119,
+      "expected_cost": 215.0
+    },
+    {
+      "variant": "no_pca_all78",
+      "model": "GaussianNB",
+      "n_components": 78,
+      "AUC": 0.9036,
+      "F1": 0.625,
+      "precision": 0.9518,
+      "recall": 0.4653,
+      "expected_cost": 881.0
+    },
+    {
+      "variant": "pca95_all78",
+      "model": "LogisticRegression_L1",
+      "n_components": 63,
+      "AUC": 0.9754,
+      "F1": 0.9278,
+      "precision": 0.9312,
+      "recall": 0.9243,
+      "expected_cost": 177.0
+    },
+    {
+      "variant": "pca95_all78",
+      "model": "DecisionTree_entropy",
+      "n_components": 63,
+      "AUC": 0.8859,
+      "F1": 0.8612,
+      "precision": 0.8601,
+      "recall": 0.8623,
+      "expected_cost": 335.0
+    },
+    {
+      "variant": "pca95_all78",
+      "model": "GaussianNB",
+      "n_components": 63,
+      "AUC": 0.8071,
+      "F1": 0.6388,
+      "precision": 0.7463,
+      "recall": 0.5583,
+      "expected_cost": 865.0
+    },
+    {
+      "variant": "pca90_all78",
+      "model": "LogisticRegression_L1",
+      "n_components": 55,
+      "AUC": 0.9745,
+      "F1": 0.9271,
+      "precision": 0.9312,
+      "recall": 0.9231,
+      "expected_cost": 179.0
+    },
+    {
+      "variant": "pca90_all78",
+      "model": "DecisionTree_entropy",
+      "n_components": 55,
+      "AUC": 0.8966,
+      "F1": 0.87,
+      "precision": 0.8641,
+      "recall": 0.8759,
+      "expected_cost": 311.0
+    },
+    {
+      "variant": "pca90_all78",
+      "model": "GaussianNB",
+      "n_components": 55,
+      "AUC": 0.8019,
+      "F1": 0.6246,
+      "precision": 0.7411,
+      "recall": 0.5397,
+      "expected_cost": 894.0
+    },
+    {
+      "variant": "pca95_mi30",
+      "model": "LogisticRegression_L1",
+      "n_components": 23,
+      "AUC": 0.9654,
+      "F1": 0.912,
+      "precision": 0.9109,
+      "recall": 0.9132,
+      "expected_cost": 212.0
+    },
+    {
+      "variant": "pca95_mi30",
+      "model": "DecisionTree_entropy",
+      "n_components": 23,
+      "AUC": 0.9119,
+      "F1": 0.8866,
+      "precision": 0.8671,
+      "recall": 0.9069,
+      "expected_cost": 262.0
+    },
+    {
+      "variant": "pca95_mi30",
+      "model": "GaussianNB",
+      "n_components": 23,
+      "AUC": 0.9229,
+      "F1": 0.8175,
+      "precision": 0.8754,
+      "recall": 0.7667,
+      "expected_cost": 464.0
+    }
+  ]
+}
