@@ -1,0 +1,79 @@
+{
+  "n_train": 6416,
+  "n_validation": 1605,
+  "positive_train_ratio": 0.5020261845386533,
+  "best_scratch_penalty_by_auc": "l1",
+  "cost_sensitive": {
+    "false_negative_cost": 2,
+    "false_positive_cost": 1,
+    "theoretical_threshold": 0.3333333333333333,
+    "validation_optimal_threshold": 0.4846961156090654,
+    "note": "Threshold optimal dipilih pada validation set untuk analisis. Nilai ini tidak dipakai untuk mengklaim performa pada private test."
+  },
+  "comparison": [
+    {
+      "approach": "baseline_0.5",
+      "penalty": "l1",
+      "threshold": 0.5,
+      "auc": 0.977797929794377,
+      "accuracy": 0.9358255451713395,
+      "precision": 0.937733499377335,
+      "recall": 0.93424317617866,
+      "f1": 0.9359850839030454,
+      "expected_cost": 156.0,
+      "cost_per_sample": 0.09719626168224299,
+      "tn": 749,
+      "fp": 50,
+      "fn": 53,
+      "tp": 753
+    },
+    {
+      "approach": "theoretical_1_per_3",
+      "penalty": "l1",
+      "threshold": 0.3333333333333333,
+      "auc": 0.977797929794377,
+      "accuracy": 0.9196261682242991,
+      "precision": 0.8996458087367178,
+      "recall": 0.9454094292803971,
+      "f1": 0.9219600725952815,
+      "expected_cost": 173.0,
+      "cost_per_sample": 0.10778816199376948,
+      "tn": 714,
+      "fp": 85,
+      "fn": 44,
+      "tp": 762
+    },
+    {
+      "approach": "validation_cost_optimal",
+      "penalty": "l1",
+      "threshold": 0.4846961156090654,
+      "auc": 0.977797929794377,
+      "accuracy": 0.9358255451713395,
+      "precision": 0.9355638166047088,
+      "recall": 0.9367245657568238,
+      "f1": 0.9361438313701178,
+      "expected_cost": 154.0,
+      "cost_per_sample": 0.09595015576323987,
+      "tn": 747,
+      "fp": 52,
+      "fn": 51,
+      "tp": 755
+    },
+    {
+      "approach": "class_weight_1_to_2",
+      "penalty": "l1",
+      "threshold": 0.5,
+      "auc": 0.9774640757522586,
+      "accuracy": 0.92398753894081,
+      "precision": 0.9052132701421801,
+      "recall": 0.9478908188585607,
+      "f1": 0.926060606060606,
+      "expected_cost": 164.0,
+      "cost_per_sample": 0.10218068535825545,
+      "tn": 719,
+      "fp": 80,
+      "fn": 42,
+      "tp": 764
+    }
+  ]
+}
