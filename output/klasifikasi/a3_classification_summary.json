@@ -7,7 +7,7 @@
     "false_negative_cost": 2,
     "false_positive_cost": 1,
     "theoretical_threshold": 0.3333333333333333,
-    "validation_optimal_threshold": 0.5186050810315052,
+    "validation_optimal_threshold": 0.518605081031505,
     "note": "Threshold optimal dipilih pada validation set untuk analisis. Nilai ini tidak dipakai untuk mengklaim performa pada private test."
   },
   "comparison": [
@@ -48,7 +48,7 @@
     {
       "approach": "validation_cost_optimal",
       "penalty": "l1",
-      "threshold": 0.5186050810315052,
+      "threshold": 0.518605081031505,
       "auc": 0.9775541387031557,
       "accuracy": 0.9376947040498442,
       "precision": 0.94125,
