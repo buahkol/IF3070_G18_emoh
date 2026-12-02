@@ -13,7 +13,7 @@
     "store_history": false,
     "verbose": false
   },
-  "n_features_in": 78,
-  "n_iter": 4472,
+  "n_features_in": 77,
+  "n_iter": 4495,
   "converged": true
 }
