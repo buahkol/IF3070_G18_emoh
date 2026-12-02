@@ -6,23 +6,23 @@
   "target_min": 47,
   "target_max": 91,
   "top_10_pearson": {
-    "reaksi": 0.881877151662645,
-    "ketenangan": 0.6908504712767942,
-    "potensi": 0.6568022556970696,
-    "gaji": 0.6156432398083125,
-    "lompatan": 0.585061432983439,
-    "kekuatan_tembakan": 0.5598031363238081,
-    "visi": 0.5522270723059918,
-    "nilai_pasar": 0.5482206413266946,
+    "reaksi": 0.8818771516626457,
+    "ketenangan": 0.6908504712767946,
+    "potensi": 0.6568022556970702,
+    "gaji": 0.6156432398083124,
+    "lompatan": 0.5850614329834389,
+    "kekuatan_tembakan": 0.5598031363238082,
+    "visi": 0.5522270723059922,
+    "nilai_pasar": 0.5482206413266949,
     "umpan_pendek": 0.5445786297421854,
     "umpan_panjang": 0.5385143345270494
   },
   "most_skewed": {
-    "klausul_pelepasan": 8.994388650873807,
-    "nilai_pasar": 8.555562284603557,
-    "gaji": 7.194514924572037,
-    "kiper_refleks": 2.427696675065959,
-    "kiper_posisi": 2.4214242627181504
+    "klausul_pelepasan": 8.994388650873802,
+    "nilai_pasar": 8.555562284603555,
+    "gaji": 7.1945149245720375,
+    "kiper_refleks": 2.42769667506596,
+    "kiper_posisi": 2.421424262718147
   },
   "interpretation": "Fitur dengan korelasi tinggi dipertimbangkan dalam seleksi fitur; korelasi bukan bukti kausalitas. PCA ditambahkan untuk merangkum redundansi, bukan untuk memilih fitur berdasarkan target."
 }
