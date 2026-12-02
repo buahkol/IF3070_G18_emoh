@@ -7,15 +7,15 @@
   "target_max": 91,
   "top_10_pearson": {
     "reaksi": 0.881877151662645,
-    "ketenangan": 0.6908504712767942,
-    "potensi": 0.6568022556970696,
-    "gaji": 0.6156432398083125,
-    "lompatan": 0.585061432983439,
-    "kekuatan_tembakan": 0.5598031363238081,
-    "visi": 0.5522270723059918,
-    "nilai_pasar": 0.5482206413266946,
-    "umpan_pendek": 0.5445786297421854,
-    "umpan_panjang": 0.5385143345270494
+    "ketenangan": 0.6908504712767946,
+    "potensi": 0.6568022556970701,
+    "gaji": 0.6156432398083121,
+    "lompatan": 0.5850614329834392,
+    "kekuatan_tembakan": 0.5598031363238082,
+    "visi": 0.5522270723059921,
+    "nilai_pasar": 0.5482206413266947,
+    "umpan_pendek": 0.5445786297421853,
+    "umpan_panjang": 0.5385143345270492
   },
   "most_skewed": {
     "klausul_pelepasan": 8.994388650873807,
