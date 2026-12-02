@@ -1,4 +1,12 @@
 {
+  "selected_approach": {
+    "feature_set": "collinear_removed_77",
+    "n_features": 77,
+    "penalty": "l1",
+    "alpha": 0.0001,
+    "submission_threshold": 0.5,
+    "class_weight": null
+  },
   "n_train": 6416,
   "n_validation": 1605,
   "positive_train_ratio": 0.5020261845386533,
