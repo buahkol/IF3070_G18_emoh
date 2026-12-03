@@ -5,7 +5,7 @@
   },
   "fitted": {
     "n_features_in_": {
-      "json": 30
+      "json": 77
     },
     "classes_": {
       "npz": "classes_"
