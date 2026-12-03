@@ -1,0 +1,23 @@
+{
+  "class": "NaiveBayesScratch",
+  "params": {
+    "alpha": 1.0
+  },
+  "fitted": {
+    "n_features_in_": {
+      "json": 77
+    },
+    "classes_": {
+      "npz": "classes_"
+    },
+    "n_bins_": {
+      "npz": "n_bins_"
+    },
+    "class_log_prior_": {
+      "npz": "class_log_prior_"
+    },
+    "feature_log_prob_": {
+      "npz": "feature_log_prob_"
+    }
+  }
+}
