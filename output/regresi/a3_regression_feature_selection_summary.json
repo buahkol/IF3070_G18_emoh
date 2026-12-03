@@ -1,0 +1,66 @@
+{
+  "n_features_before": 66,
+  "n_selected": 25,
+  "selected_features_in_order": [
+    "nilai_pasar",
+    "reaksi",
+    "klausul_pelepasan",
+    "gaji",
+    "potensi",
+    "kontrol_bola",
+    "umpan_pendek",
+    "ketenangan",
+    "skill_dribel",
+    "intersepsi",
+    "posisi_mental",
+    "tekel_berdiri",
+    "visi",
+    "kesadaran_menjaga",
+    "tekel_meluncur",
+    "umpan_panjang",
+    "umpan_silang",
+    "kekuatan_tembakan",
+    "tembakan_jarak_jauh",
+    "lompatan",
+    "penyelesaian",
+    "lengkung_bola",
+    "akurasi_sundulan",
+    "stamina",
+    "agresivitas"
+  ],
+  "n_pca_components": 11,
+  "explained_variance": 0.9518582758777524,
+  "diagnostics": [
+    {
+      "variant": "full",
+      "n_features": 66,
+      "mae": 1.322162780026058,
+      "rmse": 1.6964676143926671,
+      "r2": 0.9410236617455207,
+      "MAE": 1.322162780026058,
+      "RMSE": 1.6964676143926671,
+      "R2": 0.9410236617455207
+    },
+    {
+      "variant": "selected",
+      "n_features": 25,
+      "mae": 1.7718811547096107,
+      "rmse": 2.2772734448944445,
+      "r2": 0.8937284483981249,
+      "MAE": 1.7718811547096107,
+      "RMSE": 2.2772734448944445,
+      "R2": 0.8937284483981249
+    },
+    {
+      "variant": "selected_pca",
+      "n_features": 11,
+      "mae": 1.859903248288131,
+      "rmse": 2.3881956106902082,
+      "r2": 0.8831237014038956,
+      "MAE": 1.859903248288131,
+      "RMSE": 2.3881956106902082,
+      "R2": 0.8831237014038956
+    }
+  ],
+  "note": "Ridge hanya dipakai sebagai diagnosis cepat untuk membandingkan representasi. Model Linear Regression final ada di bagian Linear Regression."
+}
