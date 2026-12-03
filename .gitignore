@@ -1,5 +1,8 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-output/processed/
 .DS_Store
+
+# Hasil run notebook (dibuat ulang saat notebook dijalankan).
+# File yang sudah di-track, seperti video bonus, tetap ikut di repo.
+output/
