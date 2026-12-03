@@ -111,12 +111,12 @@ IF3070_G18_emoh/
 
 ## Kontribusi
 
-| NIM | Nama | Kontribusi |
+| Nama | NIM | Kontribusi |
 |---|---|---|
-| 18224012 | Nadine Arindy Octavia | _(diisi)_ |
-| 18224080 | Anisa Aulia Alhaqi | _(diisi)_ |
-| 18224081 | Illona Nasywa Hannum | _(diisi)_ |
-| 18224100 | Rafael Sean Hadipranoto | _(diisi)_ |
-| 18224108 | Riko Satriya Giovanni | _(diisi)_ |
+| Nadine Arindy Octavia | 18224012 | Kerangka `main.ipynb`, integrasi seluruh bagian, dan Restart & Run All<br>Kelas dasar `BaseModel` (save dan load), fungsi metrik evaluasi, serta CV dan grid search<br>Split data dan preparation pipeline<br>Data Understanding regresi: kualitas data<br>Evaluasi regresi: metrik dan plot<br>README dan release GitHub |
+| Anisa Aulia Alhaqi | 18224080 | Decision Tree Learning from scratch<br>Decision Tree C4.5 with Scikit-Learn<br>Data Understanding klasifikasi: eksplorasi<br>Feature selection dan PCA klasifikasi<br>Improvements klasifikasi: tuning, pruning, dan cross-validation<br>Submission Kaggle klasifikasi<br>Bonus: visualisasi pohon C4.5 top-N cabang |
+| Illona Nasywa Hannum | 18224081 | Naive Bayes from scratch<br>Naive Bayes with Scikit-Learn<br>Data Understanding/Data Quality<br>Latar belakang dan kompilasi laporan PDF<br>Cleaning dan scaling/diskretisasi klasifikasi<br>Error analysis klasifikasi |
+| Rafael Sean Hadipranoto | 18224100 | Logistic Regression from scratch<br>Logistic Regression with Scikit-Learn<br>Data Understanding regresi: eksplorasi<br>Feature selection dan PCA regresi<br>Model Evaluation klasifikasi<br>Bonus: cost-sensitive classification<br>Bonus: video kontur log-loss<br>Referensi, kontribusi anggota, dan form penggunaan GenAI |
+| Riko Satriya Giovanni | 18224108 | Linear Regression from scratch<br>Linear Regression with Scikit-Learn<br>Data Understanding regresi: deskripsi<br>Cleaning, encoding, dan scaling regresi<br>Error analysis regresi<br>Submission Kaggle regresi |
 
 ---
